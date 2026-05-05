@@ -1,0 +1,286 @@
+[
+  {
+    "question": "What documents are required to register land in Nepal?",
+    "answer": "To register land in Nepal you typically need: (1) Original land ownership certificate (Lalpurja), (2) Citizenship certificate of the owner, (3) Tax clearance receipt (Malpot tira), (4) Four passport-sized photos, (5) Transfer deed (Rajinama) if buying/selling, and (6) Municipality/ward recommendation letter in some cases."
+  },
+  {
+    "question": "What is Lalpurja?",
+    "answer": "Lalpurja (लालपुर्जा) is the official land ownership certificate issued by the Nepal government. It proves legal ownership of land and includes details like plot number (Kitta), area, and owner's name. It must be kept safe as it is required for all land transactions."
+  },
+  {
+    "question": "How do I pay land tax (Malpot) in Nepal?",
+    "answer": "Land tax (Malpot) in Nepal can be paid at your local Land Revenue Office (Malpot Karyalaya). You can also pay online through the government portal https://malpot.nepal.gov.np. You will need your Kitta number and land details. Tax must be paid annually to avoid penalties."
+  },
+  {
+    "question": "How do I transfer land ownership in Nepal?",
+    "answer": "To transfer land ownership: (1) Both buyer and seller must visit the Land Revenue Office together, (2) Bring original Lalpurja, citizenship certificates of both parties, (3) Pay applicable capital gains tax (if applicable), (4) Pay stamp duty based on land value, (5) Sign the transfer deed (Rajinama) in the presence of officials. The process usually takes 1–3 days."
+  },
+  {
+    "question": "What is the stamp duty rate for land transfer in Nepal?",
+    "answer": "Stamp duty for land transfer in Nepal varies: For husband/wife or immediate family: 1.5% of the land value. For others (general transfer/sale): 4% to 5% depending on the municipality. Additional local government tax may apply. Always confirm the current rate at your local Land Revenue Office as rates may change."
+  },
+  {
+    "question": "What is Kitta number?",
+    "answer": "Kitta number (कित्ता नम्बर) is a unique plot identification number assigned to each parcel of land in Nepal. It is used in all official records and transactions. You can find your Kitta number on your Lalpurja or land registration documents."
+  },
+  {
+    "question": "How do I check land records online in Nepal?",
+    "answer": "You can check land records online at: https://lris.dos.gov.np (Land Revenue Information System) and https://malpot.nepal.gov.np for tax records. You will need your district, VDC/Municipality, Ward number, and Kitta number to search for records."
+  },
+  {
+    "question": "What is the process for land measurement (Napi) in Nepal?",
+    "answer": "To get land measured officially (Napi), visit your local Survey Office (Napi Karyalaya). Steps: (1) Submit an application with your Lalpurja, citizenship, and site map, (2) Pay the measurement fee, (3) A surveyor will visit and measure the land, (4) An updated field map (Naksha) will be issued. This is required for partitioning land or resolving boundary disputes."
+  },
+  {
+    "question": "Can a foreigner buy land in Nepal?",
+    "answer": "No. Foreign nationals are NOT allowed to purchase or own land in Nepal under current law. Non-Resident Nepalis (NRNs) may have limited rights to own property under specific conditions. Foreign companies registered in Nepal may lease land for business purposes but cannot own it outright."
+  },
+  {
+    "question": "What is the process to partition family land in Nepal?",
+    "answer": "To partition family land (Ansha): (1) All legal heirs must agree and sign a partition deed, (2) Visit the Land Revenue Office with all heirs' citizenship certificates, (3) Submit the original Lalpurja and a partition application, (4) A new Lalpurja is issued to each heir with their respective share. If heirs disagree, the matter can be taken to the District Court."
+  },
+  {
+    "question": "How long does land registration take in Nepal?",
+    "answer": "A standard land registration or transfer typically takes 1 to 3 working days if all documents are in order. Complex cases involving disputes, corrections, or missing documents may take longer. Peak periods (near fiscal year-end) can cause delays."
+  },
+  {
+    "question": "What are the Land Revenue Office working hours in Nepal?",
+    "answer": "Land Revenue Offices in Nepal generally operate Sunday to Friday, 10:00 AM to 5:00 PM (4:00 PM in winter). They are closed on Saturdays and public holidays. It is advisable to arrive early as queues can be long."
+  },
+  {
+    "question": "Who are the users involved in land administration tasks through the system at Land Revenue Offices? What are their responsibilities?",
+    "answer": "System Administrator: Main System Administrator (Super Admin), Local System Administrator (Admin). System Operating Users: Service Desk (SD), Junior Revenue Officer (JRO), Land Revenue Officer (LRO), Chief Land Revenue Officer (CLRO). User responsibilities are governed by the User Responsibility Guidelines, 2071, and Operating Procedures, 2074."
+  },
+  {
+    "question": "How can a user recover a forgotten password?",
+    "answer": "Click the 'Forgot Password?' link on the homepage. Enter your Username, Mobile Number, or Email as registered in the system and click 'Submit Application.' Your password will be sent to your mobile via SMS."
+  },
+  {
+    "question": "Can a Local Admin or Super Admin view or use another user's password/secret code?",
+    "answer": "No, they cannot view or use them. However, there is a provision to change them. When a password is changed, an SMS notification is sent to the registered mobile number of the concerned user."
+  },
+  {
+    "question": "What should I do if login fails despite entering the correct Username and Password?",
+    "answer": "Check if CAPS LOCK is on or if the keyboard language is set to Nepali in the taskbar. Turn off Caps Lock and switch the language to English, then try again."
+  },
+  {
+    "question": "Under what conditions is a user account blocked? What should be done if it is blocked?",
+    "answer": "An account is blocked after five consecutive incorrect password attempts. To unblock, you can either request your Local Admin or follow the password recovery steps to receive an SMS and unblock it yourself."
+  },
+  {
+    "question": "How often should a user change their password?",
+    "answer": "Generally, changing your password at least once a month is recommended for security."
+  },
+  {
+    "question": "Why is a Secret Code required for registration/verification/approval even if the user has a username and password?",
+    "answer": "This is a two-layer security system. In addition to the login credentials, the secret code must be entered to perform critical tasks like registration, verification, and approval."
+  },
+  {
+    "question": "Can a user change their own secret code?",
+    "answer": "Currently, the authority to change a user's secret code is limited to the Local System Administrator (Admin)."
+  },
+  {
+    "question": "Can user logs be viewed? Who is responsible for monitoring daily activities?",
+    "answer": "Logs of registration, verification, approval, and data modification can be viewed via the 'Report -> User Login Report' menu."
+  },
+  {
+    "question": "Can a user login using a fingerprint?",
+    "answer": "Yes, fingerprint login is supported."
+  },
+  {
+    "question": "What is the 'Electronic Records Amendment' module used for?",
+    "answer": "It is used to correct data errors in the system for tasks where no revenue is collected."
+  },
+  {
+    "question": "When should one use 'Electronic Records Amendment' vs. the 'Amendment' module?",
+    "answer": "Use 'Electronic Records Amendment' for basic data errors. Use the 'Amendment' module for official processes requiring revenue collection, such as recording a house or attaching photos."
+  },
+  {
+    "question": "How do I update buyer/seller or plot details if they don't match the physical land records (Sresta)?",
+    "answer": "Update the details via the 'Electronic Records Amendment' module based on evidence from the physical records, ensuring remarks are added. If ownership details are wrong, use 'Terminate Ownership' and add the correct owner as a 'New Owner.' These actions require signatures from the Service Desk, JRO, and LRO."
+  },
+  {
+    "question": "How do I cancel a plot that is cancelled in physical records but still active in the system?",
+    "answer": "The Admin should deactivate the plot via the 'Electronic Records Amendment -> Inactivate Land' module."
+  },
+  {
+    "question": "What if the details on the Landownership Certificate (Lalpurja) are missing or different in the system?",
+    "answer": "The Service Desk must verify the original physical records and correct the details via the 'Electronic Records Amendment' module with clear remarks."
+  },
+  {
+    "question": "What if a person has multiple records (on different plots)?",
+    "answer": "Multiple records for the same person can be merged. If a transaction was approved by the LRO/CLRO but expenses were missed, the Admin can only correct it if the original amount is still searchable; otherwise, it cannot be edited."
+  },
+  {
+    "question": "What if a plot is incorrectly shown as 'Frozen' (Rokika) in the system?",
+    "answer": "If the physical register shows it as released, use 'Electronic Records Amendment' to release it in the system. Conversely, if it's frozen in the register but not the system, use the same module to freeze it."
+  },
+  {
+    "question": "How can I see the 'Update Tracking Report' for modifications?",
+    "answer": "It is available under 'Report -> Land/House Land Report -> Previous Transaction' or 'Report -> User Log -> Electronic Records Amendment.'"
+  },
+  {
+    "question": "Whose fingerprints, photos, and signatures must be captured during a transfer?",
+    "answer": "The Seller, Buyer, at least two witnesses, the applicant (for files), or the representative (for freezing/Rokika)."
+  },
+  {
+    "question": "Is capturing the Seller's biometrics mandatory?",
+    "answer": "Yes, it is mandatory."
+  },
+  {
+    "question": "What if the person has no fingers or unclear prints?",
+    "answer": "In such cases, procedures follow sections 6 and 7 of the 'Mahal of Paper Examination' (Muluki Ain)."
+  },
+  {
+    "question": "Do we need biometrics for Door Services or Power of Attorney (PoA)?",
+    "answer": "For Door Services (home visits), biometrics cannot be captured via electronic devices. For Authorized PoA (Seller) or General PoA (Buyer), biometrics of the grantor are not required as they are not present."
+  },
+  {
+    "question": "Do representatives from institutions (e.g., Banks) need biometrics for freezing plots?",
+    "answer": "Yes, captured electronically the first time; subsequently, they only need verification."
+  },
+  {
+    "question": "What is the purpose of 'Property Merge'?",
+    "answer": "To merge duplicate landholder records across different plots or registers to ensure a single identity in the system."
+  },
+  {
+    "question": "How is the Government of Nepal entered as an owner?",
+    "answer": "Tick the 'Government of Nepal' box. The system assigns LIN OO000000101."
+  },
+  {
+    "question": "What if a plot is duplicated (same VDC, Ward, Map, and Plot No)?",
+    "answer": "Transactions cannot be processed through the system if the plot is duplicated."
+  },
+  {
+    "question": "Can private land (Raikar) and Trust land (Guthi) be transferred in one transaction?",
+    "answer": "No. Even if presented in one document, they must be processed through separate modules (Transfer vs. Guthi Transaction)."
+  },
+  {
+    "question": "Must supporting documents be uploaded?",
+    "answer": "Yes. Documents like road recommendations, capital gains tax forms, and revenue receipts must be scanned and uploaded."
+  },
+  {
+    "question": "What should be done if more than one result appears when searching for a seller's details using their citizenship number during transaction loading?",
+    "answer": "You must select the correct landowner by verifying other details such as citizenship certificate information, three-generation family details, the landowner's address, and other available records."
+  },
+  {
+    "question": "What should be done if land/house property details that should have been entered under a single Registration Number (DR) are accidentally entered under two separate registration numbers?",
+    "answer": "If entered under two separate registration numbers, the application must be sent back to the Service Desk for re-verification. The Service Desk must open the application's Reference Number and delete all the details."
+  },
+  {
+    "question": "Can one of the existing landowners be entered into the system as a Power of Attorney (proxy)?",
+    "answer": "While the law does not prohibit it, the system currently does not have a provision to support entering an existing landowner as a Power of Attorney."
+  },
+  {
+    "question": "Which users can print the Landowner Registration Certificate (Lalpurja), and how?",
+    "answer": "Any user can print the Landowner Registration Certificate if they have been granted the necessary permissions."
+  },
+  {
+    "question": "Can a certificate (Lalpurja) be printed for land registered in the name of the Government of Nepal?",
+    "answer": "There is no provision to print a certificate for land maintained in the name of the Government of Nepal. However, if a transaction was conducted by entering the Government of Nepal as an organization, the certificate can be printed."
+  },
+  {
+    "question": "What should be done if the Landowner Registration Certificate does not print according to the designated format/layout?",
+    "answer": "You must use the browser version recommended by the Department if the printout does not match the designated format or layout."
+  },
+  {
+    "question": "How can copies of records (Sresta) be provided through the system if requested by a landowner, court, or government agency?",
+    "answer": "Copies can be provided through 'Report -> Land/House Property Report'. For agencies that do not require revenue payment (such as courts, CIAA, and projects), records can be provided directly from the system."
+  },
+  {
+    "question": "How can one check who printed a copy of the records and how many times?",
+    "answer": "The system provides logs to view details of who printed copies of records and how many times."
+  },
+  {
+    "question": "How should the standard 'Door Service' fee be shown in the system for transactions involving this facility?",
+    "answer": "Check the 'Door Service' box on the right side of the first page when entering a new application. The fee will automatically appear in the system."
+  },
+  {
+    "question": "Is tax calculated in a 'Receipt of Partition' (Ansha Bharpai) transaction where the seller is also the buyer?",
+    "answer": "Currently, the system does not automatically calculate tax in such cases; it must be entered manually by the Admin."
+  },
+  {
+    "question": "What should be done if the tax rate is incorrect in a property partition (Anshawanda) or partition receipt?",
+    "answer": "For plot-splitting (Kittakat), the Junior Officer must correct it while saving. For whole-plot transactions, the Admin must correct the error."
+  },
+  {
+    "question": "What should be done if transactions made by the same seller within a single fiscal year are not consolidated for Capital Gains Tax purposes in the system?",
+    "answer": "Transactions must be manually added together. If LRIMS transactions are not linking, the cause must be identified and the records must be joined."
+  },
+  {
+    "question": "Does the system allow a transaction if the declared transaction amount (Bagthaili) is lower than the minimum valuation entered in the system?",
+    "answer": "No, the system will not allow the transaction if the declared amount is lower than the minimum valuation for that plot."
+  },
+  {
+    "question": "Which fields are used to automatically calculate the minimum valuation of a plot in the system?",
+    "answer": "The system calculates minimum valuation based on road type, location, land category, type of land, nature of land, and plot number."
+  },
+  {
+    "question": "In what situation does the minimum valuation not calculate automatically? What should be done then?",
+    "answer": "Automatic calculation will not occur if minimum valuation data is not entered in the system or if valuation inputs differ from recommendations."
+  },
+  {
+    "question": "How is a 'Will to Take Effect After Death' (Shesh Pachhiko Bakas) processed?",
+    "answer": "It is processed by selecting 'Shesh Pachhiko Bakaspatra' within the 'Deed Passing (Likhat Parit)' module (Deed Passing -> New Application -> Shesh Pachhiko Bakaspatra)."
+  },
+  {
+    "question": "How are land transfers via an Authorized Power of Attorney processed in the system?",
+    "answer": "When entering the seller's name, select 'No' for 'Is the seller present?' and enter the Power of Attorney details including photo, thumbprint, and signature."
+  },
+  {
+    "question": "How are land transfers via a General Power of Attorney processed in the system?",
+    "answer": "When entering the buyer's name, select 'No' for 'Is the buyer present?' and enter the proxy or representative details."
+  },
+  {
+    "question": "How are guardian details entered into the system?",
+    "answer": "If the individual is a minor, a 'Guardian' option appears after entering details. Click it to input guardian information."
+  },
+  {
+    "question": "What is the purpose of the 'Transactions of Trust-Owned Land' module?",
+    "answer": "It is used to transfer tenant (Mohi) rights on Trust (Guthi) land, similar to ownership transfer in other modules."
+  },
+  {
+    "question": "How is a record established in the name of the Government of Nepal?",
+    "answer": "Select 'Establishment of Record in the name of Government of Nepal' within the Amendment module."
+  },
+  {
+    "question": "How is a whole plot maintained in the name of the Government of Nepal?",
+    "answer": "Use the 'Government of Nepal Whole Plot' sub-process within the Amendment module."
+  },
+  {
+    "question": "How is a land name transfer (Namashari) done for a person without a citizenship number or issue date?",
+    "answer": "The system allows searching by land details, so the transfer can be completed without citizenship number or issue date."
+  },
+  {
+    "question": "What should be done when transferring only a specific share (Hak Hissa) of a plot?",
+    "answer": "Enter only the details of the specific landowner whose share is being transferred."
+  },
+  {
+    "question": "What should be done if a new sheet number not in the system appears during a Halsabik process?",
+    "answer": "The Local System Administrator must enter the new sheet number into the system."
+  },
+  {
+    "question": "How should it be processed if a co-parcener takes cash instead of land during a partition (Anshawanda)?",
+    "answer": "Use the 'Non-Real Estate Transaction' module and select 'Anshawanda'. Use the same Reference Number generated for the land transaction."
+  },
+  {
+    "question": "How are land exchanges (Satta Patta) between government land and private land handled?",
+    "answer": "The Office Head can use the CLRO login to release the government land once for the transaction via the Land/House Property Report."
+  },
+  {
+    "question": "How is a transaction handled if the land area increases or decreases after a trial check?",
+    "answer": "The Service Desk must update details with remarks via 'Electronic Records Amendment' and submit for Admin approval."
+  },
+  {
+    "question": "Can details like loan amount or freezing agency name be changed after a Rokika application is approved?",
+    "answer": "No, such details cannot be changed after approval."
+  },
+  {
+    "question": "Can additional freezes (Rokika) be placed on a plot that is already frozen?",
+    "answer": "Yes, multiple freezes can be applied by courts, government agencies, or financial institutions."
+  },
+  {
+    "question": "How can multiple freezes on a single plot be released at once?",
+    "answer": "Use the 'Electronic Records Amendment' module to release multiple freezes simultaneously."
+  }
+]
